@@ -1,0 +1,8 @@
+name = "mens-corner-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mens-corner-db"
+database_id = "4cffca4a-c327-462c-b45d-258f96f59937"
