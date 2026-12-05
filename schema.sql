@@ -42,6 +42,13 @@ CREATE TABLE IF NOT EXISTS photos (
   created_at TEXT DEFAULT CURRENT_TIMESTAMP
 );
 
+CREATE TABLE IF NOT EXISTS images (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  mime TEXT NOT NULL,
+  data TEXT NOT NULL,
+  created_at TEXT DEFAULT CURRENT_TIMESTAMP
+);
+
 INSERT OR IGNORE INTO categories (name, slug) VALUES
   ('Mindset', 'mindset'),
   ('Discipline', 'discipline'),
